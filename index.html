@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kari</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+      width: 70%;
+      
+    }
+
+    /* Хэдер */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px;
+      border-bottom: 1px solid #eee;
+      margin-left: 50%;
+    }
+
+    header h1 {
+      font-size: 20px;
+      font-weight: bold;
+      margin: 0;
+    }
+
+    header img {
+      width: 24px;
+      height: 24px;
+    }
+
+    /* Каталог grid */
+    .container {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      padding: 12px;
+      margin-left: 50%;
+    }
+
+    .container div {
+      background: #f8f8f8;
+      border-radius: 12px;
+      text-align: left;
+      padding: 8px;
+    }
+
+    .container img {
+      width: 90%;
+      height: 180px;
+      border-radius: 8px;
+      margin-bottom: 6px;
+    }
+
+    .container p {
+      margin: 0;
+      font-size: 14px;
+      font-weight: bold;
+    }
+    .Товар {
+        height: 80px;
+        width: 50px;
+        margin-left: 80%;
+        display: flex;
+        justify-content: center;
+        flex-direction: row;
+    }
+    .Товар img{
+        width: 80px;
+        height: 160%;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Хэдер -->
+  <header>
+    <h1>Каталог</h1>
+    <img src="images/photo_2025-09-14_19-49-25.jpg" alt="Поиск">
+  </header>
+
+  <!-- Каталог -->
+  <div class="container">
+    <div>
+      <img src="images/photo_2025-09-14_19-40-37.jpg" alt="Женщинам">
+      <p>Женщинам</p>
+    </div>
+    <div>
+      <img src="images/photo_2025-09-14_19-35-56.jpg" alt="Мужчинам">
+      <p>Мужчинам</p>
+    </div>
+    <div>
+      <img src="images/photo_2025-09-14_19-39-13.jpg" alt="Новая коллекция">
+      <p>Новая коллекция</p>
+    </div>
+    <div>
+      <img src="images/photo_2025-09-14_19-40-04.jpg" alt="Детям">
+      <p>Детям</p>
+    </div>
+    <div>
+      <img src="images/photo_2025-09-14_19-38-56.jpg" alt="Игрушки">
+      <p>Игрушки</p>
+    </div>
+    <div>
+      <img src="images/photo_2025-09-14_19-41-31.jpg" alt="Украшения">
+      <p>Ювелирные украшения</p>
+    </div>
+    <div class="Товар">
+        <img src="images/photo_2025-09-14_19-36-18.jpg">
+        
+        <img src="images/photo_2025-09-14_19-41-50.jpg">
+        
+        <img src="images/photo_2025-09-14_19-41-53.jpg">
+        
+        <img src="images/photo_2025-09-14_19-42-33.jpg">
+        
+      <img src="images/photo_2025-09-14_19-40-55.jpg" alt="Товары для дома">
+      
+      
+    </div>
+
+  </div>
+
+</body>
+</html>
